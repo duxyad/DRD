@@ -1,0 +1,30 @@
+name: 'Inpatient'
+data_base_path: 'data'
+out_base_path: 'out'
+dirty_file: 'dirty.csv'
+clean_file: 'clean.csv'
+
+device: 'cuda:0'
+seed: 23
+
+d_model: 128
+n_head: 8
+noisy_n_layers: 3
+
+time_step: 200
+trn_step: 7000
+lr: 0.002
+batch_size: 32
+cond_drop_prob: 0.05
+dyn_col_weight_alpha: 1.0
+dyn_col_weight_window: 100
+l1_attn_weight: 1e-7
+
+sampling_steps: 20
+guidance_scale: 1.5
+n_samples: 10
+vote_threshold: 8
+sample_batch_size: 256
+
+check_interval: 50
+comment: ''
